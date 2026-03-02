@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>TechNova Formación — Aprende y Transforma</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <nav class="navbar">
+        <div class="logo">TechNova</div>
+        <ul class="nav-links">
+            <li><a href="page.html">Inicio</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="instructores.html">Instructores</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================= MAIN ================= -->
+<main>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-contenido">
+            <h1>Aprende. Crea. Transforma.</h1>
+            <p>Impulsa tu carrera en tecnología con programas diseñados para el mundo digital actual.</p>
+            <a href="cursos.html" class="btn">Explorar Cursos</a>
+        </div>
+    </section>
+
+    <!-- SECCIÓN ACERCA -->
+    <section class="contenedor">
+        <h2>¿Quiénes Somos?</h2>
+        <p>
+            En <strong>TechNova Formación</strong> ofrecemos educación tecnológica de alta calidad.
+            Nuestro objetivo es formar profesionales preparados para los retos del mercado digital.
+        </p>
+        <a href="instructores.html" class="btn">Conoce a nuestros instructores</a>
+    </section>
+
+    <!-- SECCIÓN CURSOS (3 TARJETAS OBLIGATORIAS) -->
+    <section id="cursos">
+        <div class="contenedor">
+            <h2>Nuestros Cursos Destacados</h2>
+
+            <div class="contenedor-tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Desarrollo Web Profesional</h3>
+                    <p>Aprende HTML, CSS y diseño responsivo desde cero.</p>
+                    <a href="cursos.html" class="btn">Ver más</a>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Programación con Java</h3>
+                    <p>Domina la lógica y la Programación Orientada a Objetos.</p>
+                    <a href="cursos.html" class="btn">Ver más</a>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Marketing Digital</h3>
+                    <p>Impulsa marcas con estrategias digitales modernas.</p>
+                    <a href="cursos.html" class="btn">Ver más</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN CONTACTO (FORMULARIO OBLIGATORIO) -->
+    <section id="contacto">
+        <div class="contenedor">
+            <h2>Contáctanos</h2>
+
+            <form class="formulario" action="#" method="post">
+
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+
+                <label for="asunto">Asunto</label>
+                <input type="text" id="asunto" name="asunto" placeholder="Motivo del mensaje" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+                <button type="submit" class="btn">Enviar mensaje</button>
+
+            </form>
+
+            <p style="margin-top:20px; text-align:center;">
+                ¿Prefieres una página dedicada? 
+                <a href="contacto.html">Ir a contacto completo</a>
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <div class="contenedor footer-contenido">
+        <p>TechNova Formación © 2025</p>
+        <div class="footer-links">
+            <a href="#">Política de privacidad</a>
+            <a href="#">Términos de uso</a>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
